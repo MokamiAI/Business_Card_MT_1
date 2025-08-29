@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thabiso Guda | Digital Business Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            padding: 20px;
+        }
+        
+        .business-card {
+            width: 100%;
+            max-width: 400px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .business-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-content {
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .logo {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            margin: 0 auto 20px;
+            display: block;
+            -webkit-clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+            clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+            background: white;
+            padding: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .name {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a2a6c;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 18px;
+            color: #b21f1f;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        
+        .company {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+        
+        .contact-info {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+        
+        .contact-info li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .contact-info i {
+            width: 24px;
+            margin-right: 12px;
+            color: #1a2a6c;
+        }
+        
+        .contact-info a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .contact-info a:hover {
+            color: #b21f1f;
+        }
+        
+        .address-section {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 4px solid #fdbb2d;
+        }
+        
+        .address-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1a2a6c;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .address-title i {
+            margin-right: 8px;
+        }
+        
+        .address-link {
+            color: #555;
+            text-decoration: none;
+            font-size: 14px;
+            line-height: 1.5;
+            transition: color 0.3s;
+            display: block;
+        }
+        
+        .address-link:hover {
+            color: #b21f1f;
+        }
+        
+        @media (max-width: 480px) {
+            .card-content {
+                padding: 20px;
+            }
+            
+            .name {
+                font-size: 24px;
+            }
+            
+            .title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="business-card">
+        
+        <div class="card-content">
+            <!-- Using your business_card_gr.png as the profile/logo -->
+            <img src="Picture1.jpg" alt="MTPROMOTERS" class="logo">
+            
+            <h1 class="name">Thabiso Guda</h1>
+            <p class="title"> Sales Manager </p>
+            <p class="company">T&M ♾ Promoters</p>
+
+            <ul class="contact-info">
+                <li><i class="fas fa-phone"></i> <a href="tel:+27798256382">(+27)79-825-6382</a></li>
+                <li><i class="fas fa-envelope"></i> <a href="mailto:mtinfinity02@gmail.com">mtinfinity02@gmail.com</a></li>
+                <!-- Replaced website with address section -->
+            </ul>
+
+            <!-- Address Section -->
+            <div class="address-section">
+                <div class="address-title">
+                    <i class="fas fa-map-marker-alt"></i> Address
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=1505/36+Block+XX+Soshanguve+East" 
+                   target="_blank" class="address-link">
+                    1505/36 Block XX<br>
+                    Soshanguve East
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
